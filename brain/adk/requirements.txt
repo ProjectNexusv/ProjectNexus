@@ -1,0 +1,15 @@
+google-adk>=1.0.0
+litellm>=1.0.0
+python-dotenv
+
+# Telegram webhook
+fastapi>=0.100.0
+uvicorn>=0.20.0
+httpx>=0.24.0
+
+# Async execution
+celery>=5.3.0
+redis>=5.0.0
+
+# Telegram bot (optional, for polling mode)
+python-telegram-bot>=20.0

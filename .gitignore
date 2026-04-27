@@ -1,0 +1,24 @@
+# Environment
+.env
+.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+.tmp/
+
+# Generated outputs (optional — uncomment to track generated code)
+# reaction/*.py
+# reaction/*.js
+# memory/session_log.txt
